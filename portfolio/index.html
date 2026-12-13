@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gabriella Celona</title>
+<meta name="claude:search" content="Personal portfolio website and media kit for an entertainment journalist, on-camera host, content creator and creative director. Visitors move between pages from a top navigation bar: home, hosting, digital and social, creative direction, dance, media kit and contact, with a full brands and partners list and milestones linked from home. Dark editorial look with pink accents, video clips and photos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap">
+<style>
+/* VOICE: polished entertainment media kit. IDEA: a talent one-sheet turned into a small site.
+   PICTURE: her own stage photo and clips. COLOUR and TYPE: near-black, warm ivory, one pink; Cormorant + Jost.
+   LAYOUT: sticky nav, one page per section, footer contact on every page. */
+:root{color-scheme:dark;--bg:#0B0B0D;--card:#151518;--line:#2A2A2F;--line2:#3A3A40;--ink:#F3EDE6;--soft:#CFC7C2;--mute:#A39BA1;--pink:#E0457B}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}a:hover{color:var(--pink)}
+img,video{max-width:100%}
+.wrap{max-width:1152px;margin:0 auto;padding:0 clamp(18px,5vw,64px)}
+.ser{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400}
+.eye{font-size:13px;letter-spacing:3px;color:var(--pink)}
+.muted{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:rgba(11,11,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
+.brand{font-size:13px;letter-spacing:3px;color:var(--ink);white-space:nowrap;flex:none}
+.links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:14px;color:var(--soft);border-bottom:2px solid transparent}
+.links a[aria-current=page]{color:var(--ink);border-bottom-color:var(--pink)}
+.links a.cta{margin-left:6px;padding:0 18px;border:1px solid var(--line2);border-radius:22px;align-self:center;min-height:38px}
+@media(max-width:760px){.nav .wrap{flex-direction:column;align-items:stretch;gap:0;padding-top:12px}.brand{text-align:center}.links{margin:0 -18px;padding:0 12px}}
+</style>
+<nav class="nav" aria-label="Site">
+<div class="wrap">
+<a class="brand" href="#home">GABRIELLA CELONA</a>
+<div class="links">
+<a href="#home">Home</a>
+<a href="#host">Journalist &amp; Host</a>
+<a href="#digital">Digital &amp; Social</a>
+<a href="#creative">Creative Director</a>
+<a href="#dance">Dance</a>
+<a href="#mediakit">Media Kit</a>
+<a href="#contact" class="cta">Contact</a>
+</div>
+</div>
+</nav>
+
+<style>
+.page{display:none;padding:clamp(36px,6vw,72px) 0 0;animation:fade .35s ease}
+.page.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sh{font-size:clamp(38px,6vw,56px);line-height:1.04;margin:10px 0 14px;text-wrap:balance}
+.sub{font-size:14px;letter-spacing:2px;color:var(--mute);margin:36px 0 14px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.g5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.g6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}@media(max-width:900px){.g6{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.g6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.g4,.g5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.g3,.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+video.tile{cursor:pointer;border:0;background:#000;clip-path:inset(1px round 10px);-webkit-mask-image:-webkit-radial-gradient(white,black)}
+.cap{font-size:13px;color:var(--soft);margin-top:8px;line-height:1.35}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.num{font-family:"Cormorant Garamond",Georgia,serif;font-size:46px;line-height:1;color:var(--pink)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--line2);border-radius:22px;background:transparent;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.btn:hover{border-color:var(--pink);color:var(--pink)}
+.btn.fill{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:500}
+.btn.fill:hover{color:#fff;filter:brightness(1.08)}
+.btn:focus-visible,.pl:focus-visible,.links a:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.list{list-style:none;margin:20px 0 0;padding:0}.list li{padding:12px 0;border-top:1px solid var(--line)}.list strong{font-weight:500;display:block}.list span{color:var(--soft);font-size:15px}
+.next{display:flex;justify-content:flex-end;margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+</style>
+
+<main class="wrap">
+
+<style>
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+.name{font-size:clamp(60px,10vw,108px);line-height:.95;letter-spacing:-1px;margin:18px 0 26px}
+.roles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px}
+.role{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;min-height:132px}
+.role:hover{border-color:var(--pink);color:var(--ink)}
+.role b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:26px;line-height:1.1;margin-bottom:10px}
+.role span{font-size:14px;color:var(--pink)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="page" id="p-home" aria-label="Home">
+<div class="hero">
+<div>
+<h1 class="ser name" style="margin-top:0">Gabriella Celona</h1>
+<div class="eye" style="margin-bottom:10px">OVERVIEW</div>
+<p class="muted" style="margin:0 0 14px;font-size:17px">Gabriella Celona is an entertainment journalist, on-camera host, content creator and creative director who has spent her life inside live entertainment, on the stage and behind the camera. She studied Broadcast Journalism at Emerson College and has worked live on-air television, sold-out arenas, fashion weeks, red carpet events, and brand activations.</p>
+<p class="muted" style="margin:0;font-size:17px">She is a professional dancer as she started at the young age of two, and still performs on the same stages as the artists she covers. She is the founder of DPEN Media, the <a href="https://dpen.net" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">Dance Performance Entertainment Network</a>. Currently based in Las Vegas, born and raised in Boston.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn fill" href="#contact">Work with Gabriella</a><a class="btn" href="#brands">Brands &amp; partners</a></div>
+</div>
+<div><img src="media/bf0febf9dfc27807a5129fe3ca433a5d.jpg" alt="Gabriella Celona at the Tony Awards stage" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:1px solid var(--line)"><div style="font-size:12px;color:var(--mute);margin-top:8px">Tony Awards 2026 · Photo: James Offutt, DPEN Media</div></div>
+</div>
+<div style="margin-top:56px"><div class="eye">NOTABLE BRANDS AND PARTNERS</div>
+<img src="media/9a81a96601b66c71600efeef27f6c0b5.jpg" alt="Logos: Las Vegas, The Venetian, The Cosmopolitan, lululemon, New Balance, Boston Celtics, NYSW, Runway 7, The Vanderpump Hotel, Mr. Martinis, Hip Hop International, F1 Las Vegas Grand Prix Plaza, TAO Group Hospitality, Deborah Mason School of Dance, DePasquale Ventures" style="display:block;width:100%;max-width:960px;margin:24px auto 0">
+<div style="text-align:center;margin-top:20px"><a class="btn" href="#brands">Click for the full list of brands &amp; partners →</a></div></div>
+<a class="msrow" href="#milestones"><span class="ser">Milestones &amp; accomplishments</span><span class="msarr" aria-hidden="true">→</span></a>
+<style>.msrow{margin-top:40px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--ink)}.msrow .ser{font-size:30px;line-height:1.1}.msarr{font-size:26px;color:var(--pink);transition:transform .2s}.msrow:hover{color:var(--pink)}.msrow:hover .msarr{transform:translateX(6px)}</style>
+</section>
+
+<section class="page" id="p-host" aria-label="Entertainment Journalist and Host">
+<div class="eye">01</div>
+<h2 class="ser sh">Entertainment Journalist &amp; Host</h2>
+<div class="reelbox"><video class="reel" autoplay muted loop playsinline preload="auto" title="Tap for sound" poster="media/071aadfd86f8a09f5c4c55aa7b81d263.jpg" src="media/769c92ad4af8649bbca7f21864e506e6.mp4" aria-label="Journalist and host reel"></video></div>
+<p class="hc-intro" style="margin:24px 0 8px">Fun, personable and quick on her feet, Gabriella brings guests out of their shell and makes every conversation worth watching — on red carpets, courtside, at fashion weeks and on the stages she still performs on herself.</p>
+<div class="g4" style="margin-top:16px">
+<div><video class="tile" data-silent="1" poster="media/f0d5af55f78c5af7133d9fb6b2e7c0c0.jpg" src="media/feab5d28fc43ca08d90aaccf3d527bfc.mp4" muted loop playsinline preload="metadata" aria-label="Lewis Hamilton at the Formula One Grand Prix"></video><div class="cap">Lewis Hamilton · Formula One Grand Prix</div></div>
+<div><video class="tile" data-silent="1" poster="media/c34476a4e2683551dd1627a3434dfe56.jpg" src="media/cd01bb07e0c285566b43680e9d3f2a44.mp4" muted loop playsinline preload="metadata" aria-label="Interview with Dancing with the Stars pro Adele Zaikman"></video><div class="cap">DWTS Pro Adele Zaikman</div></div>
+<div><video class="tile" data-silent="1" poster="media/caf20f2ae13a0565571e528e590a0c21.jpg" src="media/fabc8a4110e71a5dfad1afcd95d8915c.mp4" muted loop playsinline preload="metadata" aria-label="Interview with Lili Reinhart"></video><div class="cap">Lili Reinhart at Beautycon LA</div></div>
+<div><video class="tile" data-silent="1" poster="media/d25d4f6871c90fcac583f44643e348da.jpg" src="media/488a9d007ea4d3849c7276fa13ffd9c4.mp4" muted loop playsinline preload="metadata" aria-label="Interview with the Jabbawockeez"></video><div class="cap">Jabbawockeez at PUMA Flagship Block Party</div></div>
+</div>
+<div class="hc">
+
+<div class="hc-row hc-wide">
+<div>
+<div class="hc-item"><div class="hc-t ser">Mr. Martinis Espresso Martini Showdown</div><div class="hc-r">Host &amp; Campaign Lead</div><div class="hc-l">Boston</div></div>
+<div class="hc-item"><div class="hc-t ser">Advancing Life Inspiring Minds Gala</div><div class="hc-r">Creator, Producer &amp; Host</div><div class="hc-l">Boston</div></div>
+<div class="hc-item"><div class="hc-t ser">Fenway Nights</div><div class="hc-r">On-Air Personality</div><div class="hc-l">Fenway Park</div></div>
+</div>
+</div>
+
+<div class="hc-row">
+<div class="hc-lab">Coverage</div>
+<div>
+<p class="hc-ex">From red carpets and runways to dance’s biggest stages and the sidelines, Gabriella covers the moments, and the people, behind the show.</p>
+<div class="hc-all">
+<div><h3>Entertainment, Fashion &amp; Lifestyle</h3><ul><li>Tony Awards</li><li>New York Fashion Week</li><li>New York Swim Week</li><li>Beautycon LA</li><li>Jovani Runway</li><li>Runway 7</li></ul></div>
+<div><h3>Dance’s Biggest Stages</h3><ul><li>Red Bull Dance Your Style</li><li>Hip Hop International</li><li>PUMA Flagship Block Party</li><li>International Dance League</li><li>Flava of the Year</li></ul></div>
+<div><h3>Sports</h3><ul><li>Formula One Grand Prix</li><li>NBA Finals</li><li>Boston Celtics</li><li>Gronk’s Pickleball for a Purpose</li><li>All Star Cheerleading Worlds</li></ul></div>
+</div>
+</div>
+</div>
+
+<div class="hc-row">
+<div class="hc-lab">Media &amp; Press</div>
+<div>
+<div class="hc-item"><div class="hc-t ser">DPEN Media</div><div class="hc-r">Founder, Creative Director &amp; Journalist</div><div class="hc-l"></div></div>
+<div class="hc-item"><div class="hc-t ser">WEBJ News</div><div class="hc-r">Anchor &amp; MMJ</div><div class="hc-l"></div></div>
+<div class="hc-item"><div class="hc-t ser">WEBN News</div><div class="hc-r">Anchor &amp; MMJ</div><div class="hc-l"></div></div>
+<div class="hc-item"><div class="hc-t ser">InBoston Magazine</div><div class="hc-r">Red Carpet Host</div><div class="hc-l"></div></div>
+<div class="hc-item"><div class="hc-t ser">BostonMan Magazine</div><div class="hc-r">Red Carpet Correspondent</div><div class="hc-l"></div></div>
+<div class="hc-item"><div class="hc-t ser">AfterBuzz TV</div><div class="hc-r">Entertainment Critic</div><div class="hc-l"></div></div>
+<div class="hc-item"><div class="hc-t ser"><em>Slay the USA: Slaying Boston Edition</em></div><div class="hc-r">Co-author</div><div class="hc-l">#1 Bestseller</div></div>
+<div class="hc-item"><div class="hc-t ser">Emerson College</div><div class="hc-r">Bachelor’s Degree, Broadcast Journalism</div><div class="hc-l">2020–2024</div></div>
+</div>
+</div>
+</div>
+<style>
+.hc{margin-top:56px}
+.hc-intro{max-width:760px;font-size:19px;line-height:1.55;color:var(--soft);margin:0 0 20px}
+.hc-row{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:32px 0;border-top:1px solid var(--line)}
+.reelbox{margin-top:22px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);transform:translateZ(0)}
+.reel{display:block;width:calc(100% + 4px);height:calc(100% + 4px);margin:-2px;object-fit:cover;border:0;outline:0;background:#000}
+.hc-wide{grid-template-columns:1fr}
+.hc-lab{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mute);padding-top:6px}
+.hc-item{display:grid;grid-template-columns:1fr 240px 160px;gap:20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.hc-item:first-child{padding-top:0}.hc-item:last-child{border-bottom:0;padding-bottom:0}
+.hc-t{font-size:21px;line-height:1.3;color:var(--ink)}
+.hc-r{font-size:14px;color:var(--pink)}
+.hc-l{font-size:14px;color:var(--mute);text-align:right}
+.hc-seen{font-size:22px;line-height:1.6;color:var(--ink);margin:0}
+.hc-seen span{white-space:nowrap}.hc-seen i{font-style:normal;color:var(--pink);padding:0 4px}
+.hc-ex{font-size:17px;line-height:1.6;color:var(--soft);margin:0 0 24px;max-width:640px}
+.hc-all{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.hc-all ul{list-style:none;margin:0;padding:0}.hc-all li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--soft)}.hc-all li:last-child{border-bottom:0}
+.hc-all h3{min-height:46px;display:flex;align-items:flex-end;line-height:1.4;font-size:12px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:var(--pink);margin:0 0 4px;padding-bottom:10px;border-bottom:1px solid var(--line2)}
+.hc-all p{margin:0;font-size:15px;line-height:1.6;color:var(--soft)}
+.hc-link{margin-top:18px;padding:0;border:0;background:none;color:var(--pink);font:inherit;font-size:14px;letter-spacing:.5px;cursor:pointer}
+.hc-link:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:860px){.hc-all h3{min-height:0}.hc-row{grid-template-columns:1fr;gap:16px}.hc-item{grid-template-columns:1fr;gap:4px}.hc-l{text-align:left}.hc-all{grid-template-columns:1fr}.hc-seen{font-size:19px}}
+</style>
+<div class="next"><a class="btn" href="#digital">Next: Digital &amp; Social →</a></div>
+</section>
+
+<style>
+.pl{position:relative;display:block;width:100%;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--card)}
+.pl:hover,.pl[aria-pressed=true]{border-color:var(--pink)}
+.pl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
+.pl div{position:absolute;left:14px;bottom:12px;right:14px}
+.pl b{display:block;font-weight:500;font-size:16px}
+.plv{display:none}.plv.on{display:block}
+.feeds{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.feed{min-height:44px;padding:0 18px;border:1px solid var(--line2);border-radius:22px;background:transparent;color:var(--soft);font:inherit;font-size:14px;cursor:pointer}.feed[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:#fff}.feed:focus-visible{outline:2px solid var(--pink);outline-offset:3px}.fv{display:none}.fv.on{display:block}
+.vg-tools{display:flex;justify-content:flex-end;margin:-8px 0 16px}.vg-tools .btn{margin-left:8px}[hidden]{display:none!important}#vgGrid>div{position:relative}.vg-mv{display:none}#vgGrid.editing>div{outline:2px dashed var(--pink);outline-offset:3px;border-radius:10px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}#vgGrid.editing video,#vgGrid.editing .car{pointer-events:none}#vgGrid.editing .vg-mv{display:flex;position:absolute;left:6px;right:6px;bottom:6px;justify-content:space-between;z-index:5}.vg-mv button{width:36px;height:36px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:18px;cursor:pointer}#vgGrid>div.dragging{opacity:.45;cursor:grabbing}
+.vrow{display:flex;flex-wrap:wrap;justify-content:center;gap:24px 16px}.vrow>div{flex:0 0 calc((100% - 48px)/4);min-width:0}@media(max-width:900px){.vrow>div{flex-basis:calc((100% - 32px)/3)}}@media(max-width:520px){.vrow>div{flex-basis:calc((100% - 16px)/2)}}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:center;gap:24px 16px}.fgrid>div{flex:0 0 calc((100% - 32px)/3);min-width:0}.fgrid .tile,.fgrid .car{aspect-ratio:4/5!important;width:100%;height:auto}.fgrid video.tile{object-fit:cover}.fgrid .brk{flex-basis:100%;height:0}.fgrid.four{max-width:860px;margin:0 auto}.fgrid.four>div{flex-basis:calc((100% - 48px)/4)}@media(max-width:900px){.fgrid.four>div{flex-basis:calc((100% - 32px)/3)}}@media(max-width:520px){.fgrid.four>div{flex-basis:calc((100% - 16px)/2)}}@media(max-width:600px){.fgrid>div{flex-basis:calc((100% - 16px)/2)}.fgrid .brk{display:none}}
+.car{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#000}.car:focus-visible{outline:2px solid var(--pink);outline-offset:3px}.track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.track::-webkit-scrollbar{display:none}.track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}.cbadge{position:absolute;top:10px;right:10px;width:22px;height:22px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}.cnav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#111;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}.cnav.l{left:8px}.cnav.r{right:8px}.cnav[disabled]{opacity:0;pointer-events:none}.cdots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:5px}.cdots span{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45)}.cdots span.on{background:#fff}
+.vg{display:grid;grid-template-columns:1fr 2fr;gap:16px;align-items:start}
+@media(max-width:600px){.vg{grid-template-columns:1fr}.pl{aspect-ratio:4/3}}
+</style>
+<section class="page" id="p-digital" aria-label="Digital and Social Media">
+<div class="eye">02</div>
+<h2 class="ser sh">Digital &amp; Social Media:<br>Content Creator and Strategist</h2>
+<div class="card" style="display:flex;align-items:center;gap:22px;margin-top:22px;flex-wrap:wrap">
+<img src="media/bf0febf9dfc27807a5129fe3ca433a5d.jpg" alt="" style="width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none">
+<div style="flex:1 1 200px"><div style="font-size:20px;font-weight:500">Gabriella Celona</div><div class="muted" style="font-size:15px">Top performing posts 18.3M · 4.3M · 4.1M views</div></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn fill" href="https://www.tiktok.com/@gabriella.celona">Follow on TikTok</a><a class="btn fill" href="https://www.instagram.com/gabriellacelona/">Follow on Instagram</a></div>
+</div>
+<div class="sub">BRAND CAMPAIGNS</div>
+<div class="vrow">
+<div><video class="tile" poster="media/2fcf96ceede75b3ff9beed4bc2b1e501.jpg" src="media/df6dd4825839b3864e5c601bbadafa2c.mp4" muted loop playsinline preload="metadata" aria-label="The Gift to Gab x lululemon" title="Tap for sound"></video><div class="cap">Lululemon Glow Up Studio</div></div>
+<div><video class="tile" poster="media/a319f0c12460fe62ed7d28c1c2d48aea.jpg" src="media/f0fc8a8b95209cb8839c733ae08f4de0.mp4" muted loop playsinline preload="metadata" aria-label="Dunkin pumpkin spice" title="Tap for sound"></video><div class="cap">Dunkin’ Donuts Pumpkin Spice Season</div></div>
+<div><video class="tile" poster="media/f5da45fd58eee43404f648c8fdf6f94b.jpg" src="media/1a01e5fe5f0ed46a325cbce5ff367de9.mp4" muted loop playsinline preload="metadata" aria-label="Encore Boston Harbor Salon" title="Tap for sound"></video><div class="cap">Encore Boston Harbor Salon</div></div>
+<div><video class="tile" poster="media/b20de88d0b9a073472baedf731343ab6.jpg" src="media/d44bfb5bfca25476fdfd24be2033fa29.mp4" muted loop playsinline preload="metadata" aria-label="IPSY at BeautyCon LA" title="Tap for sound"></video><div class="cap">IPSY at BeautyCon LA</div></div>
+</div>
+<div class="sub">PLAYLISTS</div>
+<div class="g3" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+<button type="button" class="pl" data-pl="vegas" aria-pressed="false"><img src="media/a7007396d20ba90d233606599ffe0b1e.jpg" alt=""><div><b>@Vegas Partnership</b></div></button>
+<button type="button" class="pl" data-pl="life" aria-pressed="false"><img src="media/2fcf96ceede75b3ff9beed4bc2b1e501.jpg" alt=""><div><b>Lifestyle and Travel, UGC</b></div></button>
+</div>
+
+<div class="plv" id="pl-vegas">
+<div class="sub">@VEGAS PARTNERSHIP · LAS VEGAS CONVENTION AND VISITORS AUTHORITY (LVCVA)</div>
+<div class="g4" style="margin-bottom:24px">
+<div class="stat"><div class="num">1st</div><div class="muted" style="font-size:14px">content creator affiliate, @Vegas Summer Intern House</div></div>
+<div class="stat"><div class="num">120+</div><div class="muted" style="font-size:14px">pieces of content</div></div>
+<div class="stat"><div class="num">55+</div><div class="muted" style="font-size:14px">brands, venues, hotels and attractions</div></div>
+<div class="stat"><div class="num">10</div><div class="muted" style="font-size:14px">days</div></div>
+</div>
+<div class="vg-tools" hidden><button type="button" class="btn" id="vgEdit">Rearrange</button><span id="vgBar" hidden><button type="button" class="btn fill" id="vgSave">Save order</button> <button type="button" class="btn" id="vgCancel">Cancel</button> <span class="muted" id="vgMsg" style="font-size:14px"></span></span></div>
+<div class="vrow" id="vgGrid">
+<div data-k="27bb401b"><video class="tile" poster="media/cfa13b1f654ce86d0d090f3e4de07253.jpg" src="media/27bb401bc1182ecce4d83ac793243368.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="49dd3785"><video class="tile" poster="media/f21396472232804632e61ed1dcad7439.jpg" src="media/49dd3785edc5f86b7be91c3fe77a96f4.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="b5412c96"><video class="tile" poster="media/e3732207b11d34e6cdc04d90b09e1cb3.jpg" src="media/b5412c961ba1aeb7cf3e267e9d3035b4.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="32f99699"><video class="tile" poster="media/86be6184e38dfb791c16f1e48f0e75e1.jpg" src="media/32f996997152f7eca6bee059d0f241ce.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="1a1275ac"><video class="tile" poster="media/1cc10c4a33d49f66e95ad6c5db452386.jpg" src="media/1a1275ac41e0b4ebd1ac34041d7e66bb.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="c67c2dc1"><video class="tile" poster="media/b2e2cd0c472e2db39e2f8bc943d7dd9b.jpg" src="media/c67c2dc1977007c4b19b23d3a303e980.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="26ae9eb4"><video class="tile" poster="media/a7007396d20ba90d233606599ffe0b1e.jpg" src="media/26ae9eb4fb4f04ec842f271a14cb069b.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="41d68231"><video class="tile" poster="media/ede6abb52ed72c0d579d419446eee6bf.jpg" src="media/41d6823143d0654675789c993d62d9cb.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="2e325b32"><video class="tile" poster="media/9e392d94cde4bf0d88a54ddfd45c78e5.jpg" src="media/2e325b327d95f2c5bdaf465834ccd8c7.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="car"><div class="car" style="aspect-ratio:9/16" tabindex="0" aria-roledescription="carousel" aria-label="PLAY photo booth carousel"><div class="track"><img src="media/d3ab251e41b6814bb478c86993d03216.jpg" alt="PLAY photo booth, photo 1 of 3" loading="lazy"><img src="media/f575f94f9838309858e84245e45f541a.jpg" alt="PLAY photo booth, photo 2 of 3" loading="lazy"><img src="media/1ed0d2705aa024e555d6f280c20eddb3.jpg" alt="PLAY photo booth, photo 3 of 3" loading="lazy"></div><svg class="cbadge" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="13" height="15" rx="2" fill="none" stroke="#fff" stroke-width="2"/><rect x="3" y="7" width="13" height="15" rx="2" fill="rgba(0,0,0,.35)" stroke="#fff" stroke-width="2"/></svg><button type="button" class="cnav l" aria-label="Previous slide">‹</button><button type="button" class="cnav r" aria-label="Next slide">›</button><div class="cdots"><span class=on></span><span></span><span></span></div></div></div>
+<div data-k="2e8dd05e"><video class="tile" poster="media/9e47b51ab2b87c442e6717c60b722741.jpg" src="media/2e8dd05e17361864ad54d4094a2e2a71.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="1eebe6bd"><video class="tile" poster="media/6a0283af13e508501424fac1f4246788.jpg" src="media/1eebe6bdbf74020ed555bd3a41cfa996.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="4192e852"><video class="tile" poster="media/fde383de2f0102ea368121bca0428214.jpg" src="media/4192e85263de6f8ff537921996d7e0af.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="6931741c"><video class="tile" poster="media/432d5046f0611e4483d26938ef2f066b.jpg" src="media/6931741cba5ad12ac9266f527ca98969.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="67ba67c7"><video class="tile" poster="media/579e1ecf8d91bd157c69ff58bfbb2333.jpg" src="media/67ba67c7b1e926c4731b6c53981d296d.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="5977c3a6"><video class="tile" poster="media/1890ca72aec148038028f78dcdff009a.jpg" src="media/5977c3a60051e95fdadb96dfbf24fee9.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="445ee956"><video class="tile" poster="media/675ea6afb981cd327cdc087ee4a86ed9.jpg" src="media/445ee9561d0f05138e70355ee07fbb29.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="70010dfd"><video class="tile" poster="media/6678c3c125cb220f86b24ac00967e7e5.jpg" src="media/70010dfd2e135e429a623032fc0849a9.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="b4962508"><video class="tile" poster="media/b02c424cc61fa957f220355cddddc057.jpg" src="media/b4962508a31b79d8d37275e22639bcae.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="9eaae9b7"><video class="tile" poster="media/5d7b92966ef2f3f333e53c3d31343fd7.jpg" src="media/9eaae9b72d788ad4066ff67aa83fa3ee.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="dfc053e6"><video class="tile" poster="media/cc1df3b45a599a12327fdf67224e52c4.jpg" src="media/dfc053e6d9228f617919e6e728a04fc3.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+<div data-k="303d6a3c"><video class="tile" poster="media/5d954724f652f4273f76224b88683ce6.jpg" src="media/303d6a3cf81464540b10c907fe191113.mp4" muted loop playsinline preload="metadata" aria-label="@Vegas partnership clip" title="Tap for sound"></video></div>
+</div>
+</div>
+
+<div class="plv" id="pl-life">
+<div class="sub">TRAVEL &amp; EXCURSIONS</div>
+<div class="vrow">
+<div><video class="tile" data-silent="1" poster="media/4e58829925872a284b09c177d7ec5c3f.jpg" src="media/b029f2d96262d6e6bec3c91afafd6e22.mp4" muted loop playsinline preload="metadata" aria-label="St. Lucia view"></video></div>
+<div><video class="tile" data-silent="1" poster="media/4fd8927b0fa0694eb620d4030fb6c77e.jpg" src="media/dad141935b1a5b66ff4624a260dca79e.mp4" muted loop playsinline preload="metadata" aria-label="Harbor by boat"></video></div>
+<div><video class="tile" poster="media/6eaa2f1b6c893d5d3767579478b5ac47.jpg" src="media/53aaac86ac0532199a2b44a9df10adb6.mp4" muted loop playsinline preload="metadata" aria-label="Two Friends live set" title="Tap for sound"></video></div>
+</div>
+<div class="sub">STILLS</div>
+<div class="g4">
+<div><img class="tile" src="media/3de02b98df6711bdf82fb1bb72e3a775.jpg" alt="Travel photo, St. Lucia" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/39a28dcb76395fc9c30daa2787893b51.jpg" alt="Travel photo, St. Lucia" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/afe85c577b86c03190bbbec20019f679.jpg" alt="Travel photo, Walt Disney World" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/2b135b0c9e0a59c2a13172a0f1ae6a05.jpg" alt="Travel photo, Radio City Music Hall" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/1ea6746d8bf25bbb4e659a3be3950f25.jpg" alt="Travel photo, Tony Awards at Radio City Music Hall" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/87cd34e9e34f1afe55fbd7969f47eb9c.jpg" alt="Travel photo, the Pitons" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/a05e66098592a71cbc105d6e4e46fd59.jpg" alt="Travel photo" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/76bfab6b7e7e16b5e4736faf1599568b.jpg" alt="Travel photo, Miami" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/772c76bb82336a7b85dd8e0d22690cc4.jpg" alt="Travel photo, coastline" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/d75fa4c512698a9d3b431881a4acb0a2.jpg" alt="Travel photo" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/912c2b1dfcdc0581b807c467b69b1a2e.jpg" alt="Travel photo, Beth’s Farm Market" loading="lazy" style="aspect-ratio:3/4"></div>
+<div><img class="tile" src="media/2a125ea18b610684d8316d5f3f94af2e.jpg" alt="Travel photo, Beth’s Farm Market" loading="lazy" style="aspect-ratio:3/4"></div>
+</div>
+</div>
+
+<div class="next"><a class="btn" href="#creative">Next: Creative Director →</a></div>
+</section>
+
+<section class="page" id="p-creative" aria-label="Creative Director and Producer">
+<div class="eye">03</div>
+<h2 class="ser sh">Creative Director &amp; Producer</h2>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><div class="muted">Dance Performance Entertainment Network: Telling stories from the dancers perspective Campaign</div><a class="btn fill" href="https://dpen.net">Visit dpen.net →</a></div>
+<div style="margin-top:22px"><video class="tile" poster="media/d9c5ab5d9c4e59246455a54c748153d0.jpg" src="media/f2026f11905c57b59eb4d8021ccec634.mp4" muted loop playsinline preload="metadata" aria-label="DPEN Media campaign with Alex Yonk" title="Tap for sound" style="aspect-ratio:16/9;object-fit:contain;background:#000"></video><div class="cap"><span style="color:var(--ink)">Talent: Alexandra Yonkovich </span>· Creative Director &amp; Producer: Gabriella Celona, Cinematography: Noah Session &amp; Ayce Mangapit</div></div>
+<div class="next"><a class="btn" href="#dance">Next: Dance →</a></div>
+</section>
+
+<section class="page" id="p-dance" aria-label="Dancer and Choreographer">
+<div class="dhero">
+<div>
+<div class="eye">04</div>
+<h2 class="ser sh">Dancer &amp; Choreographer</h2>
+<p class="muted" style="max-width:760px;font-size:17px;margin:0 0 12px">Dancing and performing is the backbone of who Gabriella is and has always been at the heart of her creative journey. Since the age of two she has explored many different styles of dance, using movement as an outlet to feel centered and as a tool to collaborate and create.</p>
+<p class="muted" style="max-width:760px;font-size:17px;margin:0">She performs, choreographs and teaches. Styles: jazz, ballet, modern (Horton), jazz funk, hip-hop, heels, industry, vogue and waacking, house, contemporary and musical theater.</p>
+</div>
+<img src="media/32cfbb8c858d0b10103c3463ddf3afdd.jpg" alt="Gabriella performing on stage with a live band" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:12px;border:1px solid var(--line)">
+</div>
+<style>.dhero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}@media(max-width:760px){.dhero{grid-template-columns:1fr}}</style>
+<style>
+.cr{width:100%;border-collapse:collapse;font-size:15px}
+.cr th{text-align:left;font-weight:500;font-size:13px;color:var(--mute);padding:0 12px 8px 0;border-bottom:1px solid var(--line2)}
+.cr td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.cr td:first-child{color:var(--ink);width:46%}.cr td{color:var(--soft)}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}}
+</style>
+<div class="sub">PERFORMANCES</div>
+<table class="cr stack"><thead><tr><th>Production</th><th>Role</th><th>Location</th></tr></thead><tbody><tr><td>NKOTB Tour: Fenway Park</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>Celtics Entertainment</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>New Balance</td><td>Dancer / Choreographer</td><td>Boston, MA</td></tr><tr><td>World of Dance</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>Noyze Boston</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>Delfeayo Marsalis &amp; The Uptown Jazz Orchestra</td><td>Dancer / Freestyle</td><td>Boston, MA</td></tr><tr><td>Brickhouse NYC</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>What The Dickens!</td><td>Dancer / Choreographer</td><td>Boston, MA</td></tr></tbody></table>
+<div class="sub">CHOREOGRAPHY</div>
+<table class="cr stack"><thead><tr><th>Production</th><th>Role</th><th>Venue</th></tr></thead><tbody><tr><td>EVVY Awards (Show 41)</td><td>Dancer / Choreographer</td><td>Cutler Majestic Theatre</td></tr><tr><td>EVVY Awards (Show 42)</td><td>Dancer / Choreographer</td><td>Cutler Majestic Theatre</td></tr><tr><td>Cell Block Tango, 30th Anniversary of Chicago</td><td>Dancer / Choreographer</td><td>Tufts University</td></tr><tr><td>Hot Honey Rag, CYDP Showcase</td><td>Choreographer</td><td>John Hancock Hall at Back Bay Center</td></tr><tr><td>The Upsidedown</td><td>Dancer / Choreographer</td><td>Paramount Theatre</td></tr></tbody></table>
+<div class="sub">PROJECTS · FILM &amp; MUSIC VIDEO</div>
+<table class="cr stack"><thead><tr><th>Production</th><th>Role</th><th>Location</th></tr></thead><tbody><tr><td>“Everything Hallelujah” concept video</td><td>Dancer / Director</td><td>Boston, MA</td></tr><tr><td>“B*tch I’m The Man” concept video</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>“About That Time” music video</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>“Cryin’ Cuz I Love You” concept video</td><td>Dancer</td><td>Boston, MA</td></tr><tr><td>“Lululemon Glow Up” studio promotional video</td><td>Dancer / Choreographer</td><td>Boston, MA</td></tr><tr><td>“Clown” music video</td><td>Dancer / Choreographer</td><td>Boston, MA</td></tr><tr><td>EUDT Presents: Cinema, Interstellar, Vices &amp; Virtues</td><td>Dancer</td><td>Boston, MA</td></tr></tbody></table>
+<div style="margin-top:28px"><a class="btn fill" href="https://www.youtube.com/watch?v=dAaPgJvElUk&amp;list=PLX3M1Ry9SsIQQb3QjU4bNV_FXZubYqA1Z">Watch performances on YouTube →</a></div>
+<div class="next"><a class="btn" href="#mediakit">Next: Media Kit →</a></div>
+</section>
+
+<style>
+.full{display:none;margin-top:28px;font-size:14px;align-items:start}
+.full.on{display:grid}
+.full strong{font-weight:500}
+.full .muted{margin:2px 0 14px}
+@media(max-width:860px){.full.on{grid-template-columns:1fr}}
+</style>
+<section class="page" id="p-mediakit" aria-label="Media Kit">
+<div class="eye">MEDIA KIT</div>
+<h2 class="ser sh">Partner with Gabriella</h2>
+<p class="hc-intro" style="margin:14px 0 0">Entertainment journalist, on-camera host and social-first creator based in Las Vegas. Gabriella builds the experience first, then tells its story, from the activation itself to the content your audience sees.</p>
+<div class="mk-tags"><span>Entertainment &amp; Events</span><span>Fashion &amp; Beauty</span><span>Dance &amp; Performance</span><span>Sports</span><span>Travel, Lifestyle &amp; Hospitality</span></div>
+
+
+<div class="hc-row" style="margin-top:44px"><div class="hc-lab">Platforms</div><div class="mk-plat">
+<a href="https://www.instagram.com/gabriellacelona/"><span>Instagram</span>@gabriellacelona<em>18K avg. views per Reel</em></a>
+<a href="https://www.tiktok.com/@gabriella.celona"><span>TikTok</span>@gabriella.celona<em>202.1K followers · 6.9M likes</em></a>
+</div></div>
+
+<div class="hc-row"><div class="hc-lab">Partnerships</div><div><div class="mk-grid">
+<div class="mk-s"><div class="mk-st ser">Social Content</div><div class="mk-sd">Instagram Reels, carousels and Stories, TikTok videos, cross-platform syndication</div></div>
+<div class="mk-s"><div class="mk-st ser">UGC</div><div class="mk-sd">Photo and video content for your brand’s own channels and ads</div></div>
+<div class="mk-s"><div class="mk-st ser">Hosting &amp; On-Camera</div><div class="mk-sd">Event and red carpet hosting, interviews, branded video series</div></div>
+<div class="mk-s"><div class="mk-st ser">Event Coverage &amp; Activations</div><div class="mk-sd">Event appearances, live coverage and behind-the-scenes content</div></div>
+<div class="mk-s"><div class="mk-st ser">Creative Direction &amp; Production</div><div class="mk-sd">Campaign concept, direction and production from start to finish</div></div>
+<div class="mk-s"><div class="mk-st ser">Social Media Management</div><div class="mk-sd">Strategy, content calendars and execution through PERSONA</div></div>
+</div>
+<p class="mk-add">Add-ons available: usage rights, paid usage and whitelisting, exclusivity.</p>
+</div></div>
+
+<div class="mk-cta">
+<div><div class="ser" style="font-size:32px;line-height:1.1">Rates available on request</div><div class="muted" style="margin-top:6px">Packages are built around your campaign goals, deliverables and timeline.</div></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn fill" href="mailto:thegifttogab@gabriellacelona.com?subject=Brand%20partnership%20inquiry">Request rates</a><a class="btn" href="#brands">Brands &amp; partners</a></div>
+</div>
+<div class="next"><a class="btn" href="#contact">Next: Contact →</a></div>
+</section>
+<style>
+.mk-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.mk-tags span{padding:7px 14px;border:1px solid var(--line2);border-radius:20px;font-size:13px;letter-spacing:.5px;color:var(--soft)}
+.mk-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.mk-stat{border:1px solid var(--line);border-radius:12px;padding:24px 22px}
+.mk-n{font-size:42px;line-height:1;color:var(--pink)}.mk-l{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.5}
+.mk-plat{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.mk-plat a{display:block;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:18px;color:var(--ink)}.mk-plat a:hover{border-color:var(--pink)}
+.mk-plat em{display:block;font-style:normal;font-size:14px;color:var(--pink);margin-top:4px}
+.mk-plat span{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.mk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 32px}
+.mk-s{padding:16px 0;border-bottom:1px solid var(--line)}.mk-st{font-size:21px;color:var(--ink)}.mk-sd{font-size:14px;color:var(--soft);margin-top:4px;line-height:1.5}
+.mk-add{font-size:14px;color:var(--mute);margin:18px 0 0}
+.mk-cta{margin-top:44px;padding:32px;border-radius:12px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--pink);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+@media(max-width:860px){.mk-stats,.mk-grid,.mk-plat{grid-template-columns:1fr}}
+</style>
+
+<section class="page" id="p-brands" aria-label="Brands and Partners">
+<a class="btn" href="#home" style="margin-bottom:24px">← Back</a>
+<div class="eye">BRANDS &amp; PARTNERS</div>
+<h2 class="ser sh">Full list of brands &amp; partners</h2>
+<div class="g3 full on" id="fullList">
+<div>
+<div class="sub" style="margin-top:0">LAS VEGAS · @VEGAS (LVCVA × YKONE)</div>
+<strong>Resorts</strong><div class="muted">The Vanderpump Hotel, The Cosmopolitan, The Venetian Resort, Bellagio, Caesars Palace, Circa, Circus Circus, Fontainebleau, Luxor, Mandalay Bay, New York-New York, Paris Las Vegas, Park MGM, Resorts World, The LINQ, The STRAT</div>
+<strong>Restaurants</strong><div class="muted">Beauty &amp; Essex, Best Friend (Roy Choi), Black Tap, Block 16 Food Hall, Cheri Rooftop, Eataly, Esther’s Kitchen, Flanker, Giada, Gordon Ramsay Hell’s Kitchen, In-N-Out (world’s largest), Ivan Ramen, Overlook Grill &amp; Pool, Sadelle’s, Superfrico, TAO Bistro, Via Via Food Hall, Zeppola Cafe</div>
+<strong>Nightlife</strong><div class="muted">LIV Nightclub &amp; LIV Beach, OMNIA Dayclub, TAO Nightclub, Zouk Nightclub, Stadium Swim, Barbershop Cuts &amp; Cocktails, Commonwealth, Lucky Day, Park on Fremont, The Underground, We All Scream</div>
+<strong>Shows</strong><div class="muted">Wizard of Oz at Sphere, Absinthe, The Party (Spiegelworld), Mad Apple (Cirque du Soleil), Universal Horror Unleashed</div>
+<strong>Attractions</strong><div class="muted">F1 Drive at Grand Prix Plaza, Bellagio Conservatory, Fly LINQ Zipline &amp; High Roller, Fremont Street Experience, Maverick Helicopters, Neon Museum, The Mob Museum, SPEEDVEGAS, FlyOver, Arte Museum, Big Apple Coaster, Play Playground, STRAT thrill rides, Swingers Mini Golf, Venetian gondolas</div>
+<strong>Groups</strong><div class="muted">TAO Group Hospitality, Spiegelworld, Social City / PUMA, BLVD, Downtown Las Vegas</div>
+</div>
+<div>
+<div class="sub" style="margin-top:0">BOSTON</div>
+<strong>Sports &amp; events</strong><div class="muted">Boston Celtics / Celtics Entertainment, Fenway Park (Fenway Nights), Gronk’s Pickleball for a Purpose, Boston Calling, New Balance, DePasquale Ventures</div>
+<strong>Clients &amp; employers</strong><div class="muted">Encore Boston Harbor (Wynn Resorts), Advanced Therapy Center, Arc Angel Communications, Commonwealth of Massachusetts (State Contract PRF86)</div>
+<strong>Mr. Martinis Espresso Martini Showdown</strong><div class="muted">Mr. Martinis, Sir Winston, Wicked Craft Co., 2Twenty2, The Daily Catch, L’Osteria, 1928 Beacon Hill, Publico, Joia Lounge, Rock &amp; Rye, Estella, Eva</div>
+<strong>Community &amp; DPEN Media partners</strong><div class="muted">Advancing Life Inspiring Minds Gala, Deborah Mason Performing Arts Center, Back to the Funk, Cambridge Youth Dance Ensemble</div>
+<strong>Media &amp; education</strong><div class="muted">Emerson College, <em>Slay the USA: Slaying Boston Edition</em>, AfterBuzz TV</div>
+</div>
+<div>
+<div class="sub" style="margin-top:0">NATIONAL · ENTERTAINMENT, FASHION &amp; LIFESTYLE</div>
+<strong>Brands</strong><div class="muted">lululemon, PUMA, Lip Smacking Foodie Tours</div>
+<strong>Entertainment &amp; fashion</strong><div class="muted">Tony Awards, New York Fashion Week, Runway 7, Jovani, New York Swim Week, Beautycon LA, NBA Finals</div>
+<strong>Dance &amp; competition</strong><div class="muted">Hip Hop International, Red Bull Dance Your Style, International Dance League, Flava of the Year, All Star Cheerleading Worlds, the Jabbawockeez, Super Cr3w</div>
+</div>
+</div>
+<div class="next"><a class="btn" href="#home">← Back to Home</a></div>
+</section>
+
+<style>
+.list{list-style:none;margin:20px 0 0;padding:0}
+.list li{padding:12px 0;border-top:1px solid var(--line)}
+.list strong{font-weight:500;display:block}
+.list span{color:var(--soft);font-size:15px}
+</style>
+<section class="page" id="p-milestones" aria-label="Milestones">
+<a class="btn" href="#home" style="margin-bottom:24px">← Back</a>
+<div class="eye">MILESTONES &amp; OTHER ACCOMPLISHMENTS</div>
+<h2 class="ser sh">Milestones</h2>
+<div class="ms">
+<div class="hc-row"><div class="hc-lab">Education</div><div><div class="ms-i"><div class="ms-t ser">Emerson College</div><div class="ms-d">Bachelor’s Degree, Broadcast Journalism · 2020–2024</div></div></div></div>
+<div class="hc-row"><div class="hc-lab">Founder &amp; Leadership</div><div><div class="ms-i"><div class="ms-t ser">Founder &amp; Creative Director, DPEN Media</div><div class="ms-d">Dance Performance Entertainment Network · <a href="https://dpen.net" style="color:var(--pink)">dpen.net</a></div></div><div class="ms-i"><div class="ms-t ser">Founder, PERSONA</div><div class="ms-d">Social-first digital and social media management studio</div></div><div class="ms-i"><div class="ms-t ser">Creator, Producer &amp; Host, Advancing Life Inspiring Minds Gala</div><div class="ms-d">Raised $10,000 in its inaugural year</div></div></div></div>
+<div class="hc-row"><div class="hc-lab">Digital Impact</div><div><div class="ms-i"><div class="ms-t ser">Selected Content Creator, @Vegas Digital &amp; Social Platforms</div><div class="ms-d">First-ever @Vegas Summer Intern House · Las Vegas Convention and Visitors Authority (LVCVA)</div></div><div class="ms-i"><div class="ms-t ser">18.3 Million Views</div><div class="ms-d">On a singular TikTok post</div></div></div></div>
+<div class="hc-row"><div class="hc-lab">Publishing &amp; Media</div><div><div class="ms-i"><div class="ms-t ser">Co-author, <em>Slay the USA: Slaying Boston Edition</em></div><div class="ms-d">#1 Bestseller · City Series</div></div><div class="ms-i"><div class="ms-t ser">Entertainment Critic, AfterBuzz TV</div><div class="ms-d"></div></div></div></div>
+</div>
+<style>.ms{margin-top:28px}.ms .hc-row:first-child{border-top:1px solid var(--line)}.ms-i{padding:14px 0;border-bottom:1px solid var(--line)}.ms-i:first-child{padding-top:0}.ms-i:last-child{border-bottom:0;padding-bottom:0}.ms-t{font-size:21px;line-height:1.3;color:var(--ink)}.ms-d{font-size:14px;color:var(--mute);margin-top:4px}.ms-d:empty{display:none}</style>
+<div class="next"><a class="btn" href="#home">← Back to Home</a></div>
+</section>
+
+<section class="page" id="p-contact" aria-label="Contact">
+<div class="eye">CONTACT</div>
+<h2 class="ser" style="font-size:clamp(48px,8vw,88px);line-height:1;margin:14px 0 28px">Let’s work <span style="font-style:italic;color:var(--pink)">together.</span></h2>
+<style>
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:8px}
+.pillar{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:12px;padding:26px 26px 24px;display:flex;flex-direction:column;gap:10px}
+.pillar h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:clamp(30px,4vw,40px);line-height:1.05;color:var(--c)}
+.pillar p{margin:0 0 8px;color:var(--soft)}
+.pillar .btn{align-self:flex-start;background:var(--c);border-color:var(--c);color:#fff;font-weight:500;overflow-wrap:anywhere}
+.pillar .btn:hover{color:#fff;filter:brightness(1.08)}
+.pillar .addr{font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+@media(max-width:700px){.pillars{grid-template-columns:1fr}}
+</style>
+<div class="pillars">
+<div class="pillar" style="--c:var(--pink)">
+<h3>The Gift to Gab</h3>
+<p>Hosting, interviews, brand content, social media management and creative direction. Rates on inquiry.</p>
+<a class="btn" href="mailto:thegifttogab@gabriellacelona.com">Email Gabriella</a>
+<div class="addr">thegifttogab@gabriellacelona.com</div>
+</div>
+<div class="pillar" style="--c:#E0262F">
+<h3>DPEN Media</h3>
+<p>Dance Performance Entertainment Network: media partnerships, event coverage and dance storytelling.</p>
+<a class="btn" href="mailto:media@dpen.net">Email DPEN Media</a>
+<div class="addr">media@dpen.net · <a href="https://dpen.net" style="color:#E0262F;text-decoration:underline;text-underline-offset:3px">dpen.net</a></div>
+</div>
+</div>
+<div class="g3" style="margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+<a class="card" href="https://www.instagram.com/gabriellacelona/"><div class="muted" style="font-size:13px">Instagram</div><div style="font-size:18px">@gabriellacelona</div></a>
+<a class="card" href="https://www.tiktok.com/@gabriella.celona"><div class="muted" style="font-size:13px">TikTok</div><div style="font-size:18px">@gabriella.celona</div></a>
+<a class="card" href="https://gabriellacelona.com"><div class="muted" style="font-size:13px">Website</div><div style="font-size:18px">gabriellacelona.com</div></a>
+<a class="card" href="https://dpen.net"><div class="muted" style="font-size:13px">DPEN Media</div><div style="font-size:18px">dpen.net</div></a>
+</div>
+</section>
+
+</main>
+
+<style>
+.foot{margin-top:72px;border-top:3px solid var(--pink);background:var(--card)}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-top:32px;padding-bottom:32px}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--soft)}
+</style>
+<footer class="foot">
+<div class="wrap">
+<div><div class="ser" style="font-size:32px;line-height:1.05">Gabriella Celona</div><div style="display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px"><a href="mailto:thegifttogab@gabriellacelona.com" class="muted">thegifttogab@gabriellacelona.com</a><a href="mailto:media@dpen.net" style="color:#E0262F">media@dpen.net</a></div></div>
+<nav aria-label="Footer"><a href="#home">Home</a><a href="#host">Host</a><a href="#digital">Digital</a><a href="#creative">Creative</a><a href="#dance">Dance</a><a href="#mediakit">Media Kit</a><a href="#contact">Contact</a></nav>
+</div>
+</footer>
+
+<script>
+{
+for(const c of document.querySelectorAll('.stack td')){c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}
+const pages=['home','host','digital','creative','dance','mediakit','brands','milestones','contact'];
+const inView=new Set();
+const tryPlay=v=>{if(v.offsetParent!==null&&inView.has(v)){const p=v.play();if(p&&p.catch)p.catch(()=>{})}else{v.pause();if(v.offsetParent===null)v.muted=true}};
+const vio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)inView.add(e.target);else inView.delete(e.target);tryPlay(e.target)}),{threshold:0.2});
+document.querySelectorAll('video:not(.noauto)').forEach(v=>vio.observe(v));
+const playVisible=()=>{document.querySelectorAll('video:not(.noauto)').forEach(tryPlay)};
+const route=()=>{
+  let id=(location.hash||'#home').slice(1);if(!pages.includes(id))id='home';
+  pages.forEach(p=>document.getElementById('p-'+p).classList.toggle('on',p===id));
+  document.querySelectorAll('.links a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  const cur=document.querySelector('.links a[aria-current]');if(cur)cur.scrollIntoView({block:'nearest',inline:'center'});
+  window.scrollTo(0,0);playVisible();
+};
+addEventListener('hashchange',()=>document.querySelectorAll('video.noauto').forEach(v=>v.pause()));addEventListener('hashchange',route);route();
+
+document.querySelectorAll('.pl').forEach(b=>b.addEventListener('click',()=>{
+  const k=b.dataset.pl,open=b.getAttribute('aria-pressed')!=='true';
+  document.querySelectorAll('.pl').forEach(x=>x.setAttribute('aria-pressed','false'));
+  document.querySelectorAll('.plv').forEach(x=>x.classList.remove('on'));
+  if(open){b.setAttribute('aria-pressed','true');const v=document.getElementById('pl-'+k);v.classList.add('on');v.scrollIntoView({behavior:'smooth',block:'start'})}
+  playVisible();
+}));
+
+document.querySelectorAll('.car').forEach(c=>{const t=c.querySelector('.track'),n=t.children.length,ds=c.querySelectorAll('.cdots span'),l=c.querySelector('.cnav.l'),r=c.querySelector('.cnav.r');
+const cur=()=>t.clientWidth?Math.round(t.scrollLeft/t.clientWidth):0;
+const upd=()=>{const i=cur();ds.forEach((d,k)=>d.classList.toggle('on',k===i));l.disabled=i<=0;r.disabled=i>=n-1};
+const go=d=>t.scrollTo({left:(cur()+d)*t.clientWidth,behavior:'smooth'});
+l.addEventListener('click',()=>go(-1));r.addEventListener('click',()=>go(1));
+c.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}if(e.key==='ArrowRight'){go(1);e.preventDefault()}});
+t.addEventListener('scroll',()=>requestAnimationFrame(upd));upd()});
+
+const vgGrid=document.getElementById('vgGrid');
+const vgApply=order=>{if(!Array.isArray(order))return;const map={};[...vgGrid.children].forEach(c=>map[c.dataset.k]=c);order.forEach(k=>{if(map[k]){vgGrid.appendChild(map[k]);delete map[k]}});Object.values(map).forEach(c=>vgGrid.appendChild(c))};
+let vgSaved=null;
+
+[...vgGrid.children].forEach(t=>{const m=document.createElement('div');m.className='vg-mv';m.innerHTML='<button type="button" data-d="-1" aria-label="Move earlier">&#8592;</button><button type="button" data-d="1" aria-label="Move later">&#8594;</button>';t.appendChild(m)});
+vgGrid.addEventListener('click',e=>{const b=e.target.closest('.vg-mv button');if(!b||!vgGrid.classList.contains('editing'))return;e.preventDefault();const t=b.closest('#vgGrid>div');if(b.dataset.d==='-1'){if(t.previousElementSibling)vgGrid.insertBefore(t,t.previousElementSibling)}else{if(t.nextElementSibling)vgGrid.insertBefore(t.nextElementSibling,t)}});
+let vgDrag=null;
+vgGrid.addEventListener('pointerdown',e=>{if(!vgGrid.classList.contains('editing')||e.target.closest('.vg-mv'))return;const t=e.target.closest('#vgGrid>div');if(!t)return;e.preventDefault();vgDrag=t;t.classList.add('dragging');try{vgGrid.setPointerCapture(e.pointerId)}catch(_){}});
+vgGrid.addEventListener('pointermove',e=>{if(!vgDrag)return;e.preventDefault();const el=document.elementFromPoint(e.clientX,e.clientY);const over=el&&el.closest('#vgGrid>div');if(!over||over===vgDrag)return;const kids=[...vgGrid.children];if(kids.indexOf(vgDrag)<kids.indexOf(over))vgGrid.insertBefore(vgDrag,over.nextElementSibling);else vgGrid.insertBefore(vgDrag,over)});
+const vgEnd=()=>{if(vgDrag){vgDrag.classList.remove('dragging');vgDrag=null}};
+vgGrid.addEventListener('pointerup',vgEnd);vgGrid.addEventListener('pointercancel',vgEnd);
+(async()=>{
+  const C=window.claude; if(!C||!C.use)return;
+  const art=await C.use('artifact'); if(!art)return;
+  const usr=await C.use('user'); let can=false;
+  if(usr){try{can=(await usr.canEdit())||(await usr.isOwner())}catch(_){}}
+  if(!can)return;
+  const tools=document.querySelector('.vg-tools'),edit=document.getElementById('vgEdit'),bar=document.getElementById('vgBar'),save=document.getElementById('vgSave'),cancel=document.getElementById('vgCancel'),msg=document.getElementById('vgMsg');
+  tools.hidden=false;
+  const stop=()=>{vgGrid.classList.remove('editing');bar.hidden=true;edit.hidden=false};
+  edit.addEventListener('click',()=>{vgGrid.classList.add('editing');edit.hidden=true;bar.hidden=false;msg.textContent='Drag tiles, or use the arrows.';vgGrid.querySelectorAll('video').forEach(v=>v.pause())});
+  cancel.addEventListener('click',()=>{if(vgSaved)vgApply(vgSaved);stop();msg.textContent=''});
+  save.addEventListener('click',async()=>{const order=[...vgGrid.children].map(c=>c.dataset.k);save.disabled=true;msg.textContent='Saving…';
+    try{await art.publish({'vegas-order.json':{content:JSON.stringify(order),contentType:'application/json'}});vgSaved=order;stop();msg.textContent='Saved.'}
+    catch(e){const c=e&&e.code;msg.textContent=c==='not_writer'||c==='not_granted'?'This view is read-only.':c==='conflict'?'Someone else saved first; reloading.':'Could not save ('+(c||'error')+').'}
+    finally{save.disabled=false}});
+})();
+document.querySelectorAll('.feed').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.feed').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.fv').forEach(x=>x.classList.toggle('on',x.id==='fv-'+b.dataset.feed));playVisible()}));
+document.querySelectorAll('video:not([data-silent])').forEach(v=>v.addEventListener('click',()=>{
+  const on=v.muted;document.querySelectorAll('video').forEach(x=>x.muted=true);
+  v.muted=!on;if(on){v.currentTime=0;const p=v.play();if(p&&p.catch)p.catch(()=>{})}
+}));
+
+}
+</script>
+</body>
+</html>
